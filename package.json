@@ -68,14 +68,14 @@
     "tailwindcss": "^4",
     "tsx": "^4.22.4",
     "typescript": "^5",
-    "vite": "^8.1.6",
+    "vite": ">=8.3.7 <8.4.0",
     "vitest": "^4.1.12"
   },
   "pnpm": {
     "overrides": {
       "fast-uri": "^3.1.8",
       "undici": "^7.29.1",
-      "vite": "^8.1.6",
+      "vite": ">=8.3.7 <8.4.0",
       "postcss": "^8.5.18",
       "sharp": "^0.35.5",
       "source-map-js": "^1.2.2",
